@@ -1,6 +1,6 @@
 # java-exercises
 
-These are my owwn practice programs, written while learning Java from
+These are my own practice programs, written while learning Java from
 *Introduction to Programming Using Java* by David J. Eck.
 
 ## Run a program
