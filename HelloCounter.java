@@ -6,8 +6,6 @@ public class HelloCounter {
         Scanner stringObj = new Scanner(System.in);
         System.out.println("Enter your string: ");
         String string = stringObj.nextLine();
-        // char quote = '"';
-        // System.out.print("The length of the String " + quote + string + quote + " is: ");
         System.out.print("The length of the String \"" + string + "\" is: ");
         System.out.println(string.length());
     }
