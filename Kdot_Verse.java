@@ -1,7 +1,7 @@
 /*This class, prints out a a text block containing the 2nd Verse of the record,
   "Like That" by Future, Metro Boomin and Kendrick Lamar */
 
-public class string_block {
+public class Kdot_Verse {
     public static void main(String[] args) {
     String verse = """
         These niggas talkin' out of they necks
