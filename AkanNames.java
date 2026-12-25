@@ -30,7 +30,7 @@ public class AkanNames {
         try {
             gender = genderL == null | genderL.isBlank() ? null : Gender.valueOf(genderL.substring(0, 1).toUpperCase());
         } catch (IllegalArgumentException e) {
-            throw new IllegalArgumentException("\nSorry you're non-binary, better luck next time\n");
+            throw new IllegalArgumentException("\nPlease enter M/F.\nSorry you're non-binary, better luck next time\n");
         }
 
         enum Akan_enum { KWESI, KWADWO, KWABENA, KWAKU, YAW, KOFI, KWAME,
