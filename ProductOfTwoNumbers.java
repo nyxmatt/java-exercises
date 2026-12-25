@@ -7,13 +7,14 @@ public class ProductOfTwoNumbers {
 
         Scanner num1Obj = new Scanner(System.in);
         System.out.println("Enter the first number: ");
-        double num1 = num1Obj.nextInt();
+        double num1 = num1Obj.nextDouble();
 
         Scanner num2Obj = new Scanner(System.in);
         System.out.println("Enter the first number: ");
-        double num2 = num2Obj.nextInt();
+        double num2 = num2Obj.nextDouble();
 
         double x = num1 * num2;
         System.out.printf("The pruduct of %g and %g is: %g", num1, num2, x);
+        System.out.println();
     }
 }
