@@ -6,61 +6,62 @@ public class AkanNames {
 
         Scanner nameObj = new Scanner(System.in);
         System.out.println("What is your name?\n");
-        String name = nameObj.nextLine();
+        String nameL = nameObj.nextLine();
+        String name = nameL.toUpperCase();
 
-        enum Day { SUN, MON, TUE, WED, THU, FRI,SAT }
+        enum Day { SUNDAY, MONDAY, TUESDAY, WEDNESDAY, THURSDAY, FRIDAY, SATURDAY }
         Scanner dayOfWeekObj = new Scanner(System.in);
-        System.out.println("""
-            Which of the week were you born?
-            Note: Enter the first 3 letters of your day in Captial letters
-            E.g. MON for Monday, TUE for Tuesday, WED, for Wednesday, etc.""");
-        Day dayOfWeek;
-        try { dayOfWeek = Day.valueOf(dayOfWeekObj.nextLine());
+        System.out.print("\n");
+        System.out.println("Which day of the week were you born?\n");
+        String dayOfWeekL = dayOfWeekObj.nextLine();
+        Day dayOfWeek = null;
+        try {
+            dayOfWeek = dayOfWeekL == null || dayOfWeekL.isBlank() ? null : Day.valueOf(dayOfWeekL.toUpperCase());
         } catch (IllegalArgumentException e) {
-            throw new IllegalArgumentException("""
-                Your input is invalid.
-                Note: Enter the first 3 letters of your day in Captial letters
-                E.g. MON for Monday, TUE for Tuesday, WED, for Wednesday, etc.""");
+            System.out.print("\n");
+            throw new IllegalArgumentException("Your input is invalid. " + dayOfWeekL + " is not a valid Day");
         }
 
         enum Gender { M, F}
         Scanner genderObj = new Scanner(System.in);
-        System.out.println("Enter your gender( M/F): ");
-        Gender gender;
-        try { gender = Gender.valueOf(genderObj.nextLine());
+        System.out.println("\nEnter your gender( M/F): \n");
+        String genderL = genderObj.nextLine();
+        Gender gender = null;
+        try {
+            gender = genderL == null | genderL.isBlank() ? null : Gender.valueOf(genderL.substring(0, 1).toUpperCase());
         } catch (IllegalArgumentException e) {
-            throw new IllegalArgumentException("Sorry if you're non-binary, better luck next time");
+            throw new IllegalArgumentException("\nSorry you're non-binary, better luck next time\n");
         }
 
         enum Akan_enum { KWESI, KWADWO, KWABENA, KWAKU, YAW, KOFI, KWAME,
-            ESI, ADWOA, ABENA, AKUA, YAA, AFIA, AMA;
+                           ESI, ADWOA, ABENA, AKUA, YAA, AFIA, AMA;
 
             static Akan_enum of(Day dayOfWeek, Gender gender) {
                 return switch(gender) {
                     case M -> switch (dayOfWeek) {
-                        case SUN -> KWESI;
-                        case MON -> KWADWO;
-                        case TUE -> KWABENA;
-                        case WED -> KWAKU;
-                        case THU -> YAW;
-                        case FRI -> KOFI;
-                        case SAT -> KWAME;
+                        case SUNDAY -> KWESI;
+                        case MONDAY -> KWADWO;
+                        case TUESDAY -> KWABENA;
+                        case WEDNESDAY -> KWAKU;
+                        case THURSDAY -> YAW;
+                        case FRIDAY -> KOFI;
+                        case SATURDAY -> KWAME;
                     };
                     case F -> switch(dayOfWeek) {
-                        case SUN -> ESI;
-                        case MON -> ADWOA;
-                        case TUE -> ABENA;
-                        case WED -> AKUA;
-                        case THU -> YAA;
-                        case FRI -> AFIA;
-                        case SAT -> AMA;
+                        case SUNDAY -> ESI;
+                        case MONDAY -> ADWOA;
+                        case TUESDAY -> ABENA;
+                        case WEDNESDAY -> AKUA;
+                        case THURSDAY -> YAA;
+                        case FRIDAY -> AFIA;
+                        case SATURDAY -> AMA;
                     };
                 };
             }
         }
 
         Akan_enum AkanName = Akan_enum.of(dayOfWeek, gender);
-        System.out.println("Your Akan name is: " + AkanName);
-        System.out.println("Your new name is: " + name + " " + AkanName);
+        System.out.println("\nYour Akan name is: " + AkanName);
+        System.out.println("Your new name is: " + name + " " + AkanName + "\n");
     }
 }
