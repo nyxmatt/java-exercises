@@ -16,7 +16,7 @@ public class EggConverter {
         }else if (eggs == 0 && N < 144){
             System.out.println("You have " + dozen + " dozen eggs");
         }else if (eggs != 0 && N < 144) {
-            System.out.println("You have " + dozen + " dozen eggs and " + eggs + "eggs");
+            System.out.println("You have " + dozen + " dozen eggs and " + eggs + " eggs");
         }else if (grossr == 0) {
             System.out.println("You have " + gross + " gross eggs");
         }else if (grossr < 12){
