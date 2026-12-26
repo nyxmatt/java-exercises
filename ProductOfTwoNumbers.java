@@ -14,7 +14,7 @@ public class ProductOfTwoNumbers {
         double num2 = num2Obj.nextDouble();
 
         double x = num1 * num2;
-        System.out.printf("The pruduct of %g and %g is: %g", num1, num2, x);
+        System.out.printf("The product of %g and %g is: %g", num1, num2, x);
         System.out.println();
     }
 }
