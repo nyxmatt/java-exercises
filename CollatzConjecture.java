@@ -14,11 +14,11 @@ public class CollatzConjecture {
             n = stdin.nextLong();
         }
         if (n == 1) {
-            System.out.println("\nThere are 4 terms in your sequene. Your sequence is: 1 , 4 , 2 , 1");
+            System.out.println("\nThere are 4 terms in your sequene. Your sequence is: 1, 4, 2, 1");
         } else {
             while (n != 1) {
                 if (sequence.length() > 0) {
-                    sequence.append(" , ");
+                    sequence.append(", ");
                 }
                 sequence.append(n);
 
